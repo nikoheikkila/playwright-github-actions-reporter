@@ -80,7 +80,7 @@ tasks:
     desc: Validate renovate.json with the official Renovate config validator
     # No file argument: with one, the validator checks the file as a global (self-hosted) config instead of a repo config.
     # The version is pinned so a new Renovate release can't fail this check on its own; Renovate bumps it (customManagers).
-    cmd: bunx --package renovate@44.239.0 renovate-config-validator --strict
+    cmd: bunx --package renovate@44.264.1 renovate-config-validator --strict
 
   playwright:diff:
     desc: Diff reporter-facing Playwright types between the installed and a target version (default latest)
